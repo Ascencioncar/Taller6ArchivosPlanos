@@ -1,0 +1,14 @@
+C:\Users\Carlos Andres\Documents\Taller #6 - Archivos Planos\ArchivosPlano\bin\Debug\net9.0\ArchivosPlano.exe
+C:\Users\Carlos Andres\Documents\Taller #6 - Archivos Planos\ArchivosPlano\bin\Debug\net9.0\ArchivosPlano.deps.json
+C:\Users\Carlos Andres\Documents\Taller #6 - Archivos Planos\ArchivosPlano\bin\Debug\net9.0\ArchivosPlano.runtimeconfig.json
+C:\Users\Carlos Andres\Documents\Taller #6 - Archivos Planos\ArchivosPlano\bin\Debug\net9.0\ArchivosPlano.dll
+C:\Users\Carlos Andres\Documents\Taller #6 - Archivos Planos\ArchivosPlano\bin\Debug\net9.0\ArchivosPlano.pdb
+C:\Users\Carlos Andres\Documents\Taller #6 - Archivos Planos\ArchivosPlano\obj\Debug\net9.0\ArchivosPlano.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Carlos Andres\Documents\Taller #6 - Archivos Planos\ArchivosPlano\obj\Debug\net9.0\ArchivosPlano.AssemblyInfoInputs.cache
+C:\Users\Carlos Andres\Documents\Taller #6 - Archivos Planos\ArchivosPlano\obj\Debug\net9.0\ArchivosPlano.AssemblyInfo.cs
+C:\Users\Carlos Andres\Documents\Taller #6 - Archivos Planos\ArchivosPlano\obj\Debug\net9.0\ArchivosPlano.csproj.CoreCompileInputs.cache
+C:\Users\Carlos Andres\Documents\Taller #6 - Archivos Planos\ArchivosPlano\obj\Debug\net9.0\ArchivosPlano.dll
+C:\Users\Carlos Andres\Documents\Taller #6 - Archivos Planos\ArchivosPlano\obj\Debug\net9.0\refint\ArchivosPlano.dll
+C:\Users\Carlos Andres\Documents\Taller #6 - Archivos Planos\ArchivosPlano\obj\Debug\net9.0\ArchivosPlano.pdb
+C:\Users\Carlos Andres\Documents\Taller #6 - Archivos Planos\ArchivosPlano\obj\Debug\net9.0\ArchivosPlano.genruntimeconfig.cache
+C:\Users\Carlos Andres\Documents\Taller #6 - Archivos Planos\ArchivosPlano\obj\Debug\net9.0\ref\ArchivosPlano.dll
